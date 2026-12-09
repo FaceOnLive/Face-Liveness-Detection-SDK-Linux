@@ -1,35 +1,53 @@
-# Compiled SDK libraries, models & binaries — the full SDK is on the Releases page
-*.aar
-*.so
-*.so.*
-*.dll
-*.dylib
-*.a
-*.lib
-*.bin
-*.onnx
-*.pb
-*.tflite
-*.mlmodel
-*.dat
-*.pdb
-*.exe
-*.mui
-*.winmd
-*.jar
-!**/gradle/wrapper/gradle-wrapper.jar
-**/*.framework/
-opencv/
-_dependency/
-_Bin/
-dependency/
-Pods/
-*.tmp*
-*.so_*
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Runtime (Releases → lib/cpu or lib/gpu). Empty dirs on GitHub.
+lib/cpu/*
+!lib/cpu/.gitkeep
+lib/gpu/*
+!lib/gpu/.gitkeep
+!lib/**/README.md
+lib/**/*.so
+lib/**/*.fpk
+
+# Vendor source drop leftovers
+weights/
+config.ini
+libUtils.so
+libFaceSDK.so
+libSecure.so
+
+# Local docker scratch
+docker/
+
+# Local license
+activation.dat
+license.dat
+license.txt.example
+license.lic
+FP1.*
+*.fp1
+workdir/
+
+# Kit-only
+deploy.py
+upload-library.py
+upload_library.py
+lib_drive.yaml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Extra caches
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
 build/
-obj/
-.gradle/
-.dart_tool/
-DerivedData/
-*.xcuserstate
-/engine/bin/data2.bin

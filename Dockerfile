@@ -1,27 +1,32 @@
-FROM ubuntu:20.04
+# FaceLivenessDetection-Docker — liveness only
+# Native libs are linux/amd64; image runs on any Docker host (Win/Mac/Linux).
+# Before build: extract a runtime archive into ./lib/cpu/ (see lib/README.md)
+# Bookworm is glibc 2.36; native SDK libs need GLIBC_2.38+ (Debian Trixie).
+FROM --platform=linux/amd64 python:3.12-slim-trixie
 
-# Set the timezone of the container
-ENV CONTAINER_TIMEZONE=UTC
-RUN ln -snf /usr/share/zoneinfo/$CONTAINER_TIMEZONE /etc/localtime && echo $CONTAINER_TIMEZONE > /etc/timezone
+RUN apt-get update -y && apt-get install -y --no-install-recommends \
+        psmisc curl util-linux e2fsprogs libgomp1 libuuid1 zlib1g libusb-0.1-4 \
+    && rm -rf /var/lib/apt/lists/*
 
-# Create directory for the application
-RUN mkdir -p /home/faceonlive_fl
+WORKDIR /root/facesdk
 
-# Set the working directory
-WORKDIR /home/faceonlive_fl
+COPY requirements.txt .
+RUN pip3 install --no-cache-dir -r requirements.txt
 
-# Copy the application files into the container
-COPY . .
+COPY app.py sdk.py license_ux.py http_body.py run.sh ./
+COPY lib ./lib/
 
-# Make the scripts executable
-RUN chmod +x install.sh run_demo.sh
+ENV LICENSE=/root/facesdk/license.txt
+ENV LD_LIBRARY_PATH=/root/facesdk/lib/cpu
+ENV PORT=8093
+# Published port only works if the process listens on every interface.
+ENV FACESDK_BIND_HOST=0.0.0.0
+RUN chmod +x ./run.sh \
+    && test -f ./lib/cpu/libLiveEngine.so \
+    && test -f ./lib/cpu/libfacerec.so \
+    && test -f ./lib/cpu/livesdk_models.dat \
+    && test -f ./lib/cpu/libonnxruntime.so \
+    && test -f ./lib/cpu/libonnxruntime_providers_shared.so
 
-# Run the install.sh script to perform any installation tasks
-RUN apt-get update && apt-get install -y sudo
-RUN ./install.sh
-
-# Expose port 8000(flask), 7860(gradio)
-EXPOSE 8000 7860
-
-# Set the default command to run the application
-ENTRYPOINT ["./run_demo.sh"]
+CMD ["./run.sh"]
+EXPOSE 8093
