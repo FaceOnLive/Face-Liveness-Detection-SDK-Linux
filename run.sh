@@ -38,7 +38,7 @@ require_docker_launch() {
 require_docker_launch
 
 # The release page holds one archive, runtime.zip.
-LIB_RELEASE="https://github.com/FaceOnLive/FaceLivenessDetection-Docker/releases/tag/latest"
+LIB_RELEASE="https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux/releases/tag/sdk-full"
 
 if [[ ! -f lib/cpu/libLiveEngine.so ]] \
   || [[ ! -f lib/cpu/libfacerec.so ]] \

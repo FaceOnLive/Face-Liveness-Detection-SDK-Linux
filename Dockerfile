@@ -1,4 +1,4 @@
-# FaceLivenessDetection-Docker — liveness only
+# Face-Liveness-Detection-SDK-Linux — liveness only
 # Native libs are linux/amd64; image runs on any Docker host (Win/Mac/Linux).
 # Before build: extract a runtime archive into ./lib/cpu/ (see lib/README.md)
 # Bookworm is glibc 2.36; native SDK libs need GLIBC_2.38+ (Debian Trixie).

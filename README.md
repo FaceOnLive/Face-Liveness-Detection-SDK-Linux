@@ -25,11 +25,40 @@ Self-hosted identity checks for AI agents via MCP and REST.
 
 # FaceOnLive Face Liveness Detection SDK for Linux — Passive Anti-Spoofing, On-Premise REST API
 
+<!-- faceonlive-overview:start -->
+<p align="center">
+<img src="https://img.shields.io/badge/platform-Linux-7A5BC4?style=flat-square&logo=linux&logoColor=white" alt="badge">
+<img src="https://img.shields.io/badge/runs-100%25_offline-2A1E3D?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/liveness-passive-C0541A?style=flat-square" alt="badge">
+<img src="https://img.shields.io/badge/by-FaceOnLive-EC8A3A?style=flat-square" alt="badge">
+</p>
+
+On-premise **face liveness detection (face anti-spoofing) server for Linux**. Send one image and get a Real / Spoof verdict with a score. It detects printed photos, screen replays and masks, and runs fully offline.
+
+| | |
+| --- | --- |
+| **Platform** | Linux |
+| **Integration** | REST API · Docker · Python |
+| **Deployment** | On-premise server — your hardware, your network |
+| **Website** | [faceonlive.com](https://faceonlive.com) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+
+### Highlights
+
+- **Passive liveness detection** — a single RGB image, no user interaction
+- **Presentation-attack detection** — printed photo, screen replay and mask spoofs
+- **Private by design** — offline, no cloud calls; images stay on your server
+- **Production licensing** — license keys bound to your machine code
+
+### Use cases
+
+eKYC and customer onboarding · access control and face attendance · visitor and workforce check-in · fraud prevention · presentation-attack detection.
+<!-- faceonlive-overview:end -->
+
 Jump: [Quick start](#quick-start) · [Get the runtime](#get-the-runtime) · [Start the API](#start-the-api) · [SDK License](#sdk-license) · [Try it](#try-it) · [Setup on your own app](#setup-on-your-own-app) · [About SDK](#about-sdk)
 
 ## Quick start
 
-- [ ] **Native Linux:** download `runtime.zip` from Releases and extract it into `lib/cpu/`, then `./run.sh` — [Get the runtime](#get-the-runtime)
+- [ ] **Native Linux:** download `runtime.zip` from [Releases](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux/releases) and extract it into `lib/cpu/`, then `./run.sh` — [Get the runtime](#get-the-runtime)
 - [ ] Confirm it is running: `curl -s http://127.0.0.1:8093/api/v1/health` (no license needed yet)
 - [ ] Contact FaceOnLive with your machine code for a license key, then `POST /api/v1/license/activate`
 - [ ] Try it with Postman, curl, or the Gradio demo on **9093** (`python3 demo.py`)
@@ -78,7 +107,7 @@ Check your glibc with `ldd --version`. Debian Bookworm ships 2.36 and is **too o
 
 `lib/cpu/` is empty on GitHub because the native libraries and model files are too large. This product is **CPU-only** — there is no `gpu/` package.
 
-**Download the runtime from Releases**
+**Download the runtime from [Releases](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux/releases)**
 
 The release holds one archive, **`runtime.zip`** — there is a single runtime for this product.
 
