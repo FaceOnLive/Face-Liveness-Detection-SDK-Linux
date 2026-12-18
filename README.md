@@ -83,6 +83,10 @@ See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_sourc
 | ID card, passport & driver license OCR (with document liveness) (Linux) | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
 | ID document liveness & forensics (Linux) | [ID-Document-Liveness-Detection-SDK-Linux](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) |
 | Deepfake detection (Linux) | [DeepFake-Detection-SDK-Linux](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
+| Liveness web demo (browser camera) | [Face-Liveness-Detection-SDK-Web](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Web) |
+| Liveness metrics: APCER, BPCER, EER | [liveness-eval-toolkit](https://github.com/FaceOnLive/liveness-eval-toolkit) |
+| Python client for the Identity Hub API | [faceonlive-python](https://github.com/FaceOnLive/faceonlive-python) |
+| eKYC, liveness and ID verification guides | [kyc-guides](https://github.com/FaceOnLive/kyc-guides) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
 **Next step:** [read the Linux docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux#fl-linux) or [request a trial](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux).
