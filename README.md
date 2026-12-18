@@ -1,26 +1,26 @@
 <!-- faceonlive-brand:start -->
 <p align="center">
-  <a href="https://faceonlive.com/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/faceonlive-banner.svg" alt="FaceOnLive" width="288" height="100"></a>
+  <a href="https://faceonlive.com/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/faceonlive-banner.svg" alt="FaceOnLive" width="288" height="100"></a>
 </p>
 
 <p align="center">
-<a href="https://solutions.faceonlive.si/docs"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
+<a href="https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
 <a href="https://huggingface.co/FaceOnLive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/demos.svg" alt="Try live demos" width="142" height="28"></a>&nbsp;
-<a href="https://faceonlive.com/contacts/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
+<a href="https://faceonlive.com/contacts/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
 <br>
-<a href="https://faceonlive.com/" title="FaceOnLive website"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/faceonlive.svg" alt="FaceOnLive website" width="24" height="24"></a>&ensp;
+<a href="https://faceonlive.com/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux" title="FaceOnLive website"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/faceonlive.svg" alt="FaceOnLive website" width="24" height="24"></a>&ensp;
 <a href="mailto:contact@faceonlive.com" title="Email FaceOnLive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/email.svg" alt="Email FaceOnLive" width="24" height="24"></a>&ensp;
 <a href="https://www.linkedin.com/company/faceonlive-sdk/" title="FaceOnLive on LinkedIn"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/linkedin.svg" alt="FaceOnLive on LinkedIn" width="24" height="24"></a>&ensp;
 <a href="https://x.com/face_on_live" title="FaceOnLive on X"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/x.svg" alt="FaceOnLive on X" width="24" height="24"></a>&ensp;
 <a href="https://huggingface.co/FaceOnLive" title="FaceOnLive on Hugging Face"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/huggingface.svg" alt="FaceOnLive on Hugging Face" width="24" height="24"></a>
 <br>
-<a href="https://solutions.faceonlive.si/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
+<a href="https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
 Self-hosted identity checks for AI agents via MCP and REST.
 </p>
 
 <p align="center"><sub><b>On-premise face liveness detection (face anti-spoofing) server for Linux. Passive, single-image presentation attack detection for photos, screen replays and masks. REST API + Docker. FaceOnLive.</b></sub></p>
 
-> Part of the [FaceOnLive](https://faceonlive.com) on-premises identity verification suite · [solutions.faceonlive.si](https://solutions.faceonlive.si) · [Face-Liveness-Detection-SDK-Linux on GitHub](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux)
+> Part of the [FaceOnLive](https://faceonlive.com/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) on-premises identity verification suite · [solutions.faceonlive.si](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) · [Face-Liveness-Detection-SDK-Linux on GitHub](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux)
 <!-- faceonlive-brand:end -->
 
 # FaceOnLive Face Liveness Detection SDK for Linux — Passive Anti-Spoofing, On-Premise REST API
@@ -40,7 +40,7 @@ On-premise **face liveness detection (face anti-spoofing) server for Linux**. Se
 | **Platform** | Linux |
 | **Integration** | REST API · Docker · Python |
 | **Deployment** | On-premise server — your hardware, your network |
-| **Website** | [faceonlive.com](https://faceonlive.com) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+| **Website** | [faceonlive.com](https://faceonlive.com/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) · [solutions.faceonlive.si](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) |
 
 ### Highlights
 
@@ -53,6 +53,42 @@ On-premise **face liveness detection (face anti-spoofing) server for Linux**. Se
 
 eKYC and customer onboarding · access control and face attendance · visitor and workforce check-in · fraud prevention · presentation-attack detection.
 <!-- faceonlive-overview:end -->
+
+<!-- faceonlive-seo:start -->
+## Face liveness detection on Linux: FAQ
+
+**What is passive face liveness detection for Linux?**
+It checks that the face in front of the camera is a live person, from a single capture and with no blinking or head turns. This SDK is built to reject printed photo, screen-replay and mask attacks, and it runs on your own server with no cloud calls.
+
+**Does it detect deepfakes?**
+Yes. Printed photo, screen replay, 3D mask and deepfake detection run in the same call. See the [deepfake detection guide](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux).
+
+**How does liveness detection stop spoofing in an eKYC flow?**
+Run it on the selfie before you trust the face match. Combine it with a check that the ID document is genuine, and keep a manual review path for borderline scores.
+
+**Does it work offline? Where does biometric data go?**
+It works offline. Images and biometric data stay on your server; nothing is sent to FaceOnLive.
+
+**How do I get a license?**
+Request a trial at [solutions.faceonlive.si](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux). License keys are bound to your server's machine code, which the server prints on startup.
+
+**Prefer an API to hosting it yourself?**
+See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux): the same kinds of checks as REST endpoints, with nothing to host.
+
+### Related repositories
+
+| Need | Repository |
+|---|---|
+| Face recognition + liveness (Linux) | [Face-Recognition-SDK-Linux](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux) |
+| ID card, passport & driver license OCR (with document liveness) (Linux) | [ID-Card-Passport-Recognition-SDK-Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) |
+| ID document liveness & forensics (Linux) | [ID-Document-Liveness-Detection-SDK-Linux](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) |
+| Deepfake detection (Linux) | [DeepFake-Detection-SDK-Linux](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
+| Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
+
+**Next step:** [read the Linux docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux#fl-linux) or [request a trial](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux).
+
+<!-- faceonlive-seo:end -->
+
 
 Jump: [Quick start](#quick-start) · [Get the runtime](#get-the-runtime) · [Start the API](#start-the-api) · [SDK License](#sdk-license) · [Try it](#try-it) · [Setup on your own app](#setup-on-your-own-app) · [About SDK](#about-sdk)
 
@@ -305,7 +341,7 @@ HTTP endpoints: `/api/v1/health`, `/api/v1/license/device-id`, `/api/v1/licenseS
 | **ID Card, Passport & Driver License** | [Android](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android) · [iOS](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-iOS) · [Flutter](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Flutter) · [Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) · [Windows](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Windows) |
 | **ID Document Liveness** | [Linux](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) |
 | **DeepFake Detection** | [Linux](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
-| **AI agents & MCP** | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+| **AI agents & MCP** | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) · [solutions.faceonlive.si](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) |
 
-**Website** [faceonlive.com](https://faceonlive.com) · **Docs** [solutions.faceonlive.si/docs](https://solutions.faceonlive.si/docs) · **Demos** [Hugging Face](https://huggingface.co/FaceOnLive) · **Contact** [contact@faceonlive.com](mailto:contact@faceonlive.com) · [LinkedIn](https://www.linkedin.com/company/faceonlive-sdk/) · [X](https://x.com/face_on_live)
+**Website** [faceonlive.com](https://faceonlive.com/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) · **Docs** [solutions.faceonlive.si/docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Linux) · **Demos** [Hugging Face](https://huggingface.co/FaceOnLive) · **Contact** [contact@faceonlive.com](mailto:contact@faceonlive.com) · [LinkedIn](https://www.linkedin.com/company/faceonlive-sdk/) · [X](https://x.com/face_on_live)
 <!-- faceonlive-footer:end -->
